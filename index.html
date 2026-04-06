@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elite Audio & Customs in Orlando — Car audio installation, window tinting, truck suspension lifts, and custom wheels. Call (689) 351-5698.">
+<meta name="keywords" content="car audio Orlando, window tinting Orlando, truck suspension lift kits, custom wheels, car audio installation Orlando FL">
+<title>Elite Audio & Customs | Orlando, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #C8102E;
+  --red-dark: #8B0A1F;
+  --red-glow: rgba(200,16,46,0.15);
+  --black: #0A0A0A;
+  --surface: #111111;
+  --surface2: #181818;
+  --surface3: #222222;
+  --border: rgba(255,255,255,0.07);
+  --border-hot: rgba(200,16,46,0.4);
+  --text: #F0EDE8;
+  --text-muted: #8A8580;
+  --text-dim: #3A3835;
+  --gold: #C9A84C;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--black);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── NAV ─── */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 1.25rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%);
+  backdrop-filter: blur(2px);
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.1em;
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1;
+}
+.nav-logo span { color: var(--red); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--text); }
+
+.nav-cta {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red) !important;
+  border: 1px solid var(--red);
+  padding: 0.5rem 1.2rem;
+  border-radius: 2px;
+  transition: background 0.2s, color 0.2s !important;
+}
+.nav-cta:hover { background: var(--red) !important; color: white !important; }
+
+/* ─── HERO ─── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  padding: 0 3rem 5rem;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: var(--black);
+}
+
+/* Diagonal red slash */
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  right: -5%;
+  width: 55%;
+  height: 130%;
+  background: linear-gradient(160deg, var(--red-dark) 0%, var(--red) 40%, transparent 100%);
+  clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+  opacity: 0.12;
+}
+
+/* Grid texture */
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(200,16,46,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,16,46,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(135deg, transparent 30%, rgba(0,0,0,0.6) 70%);
+}
+
+.hero-number {
+  position: absolute;
+  top: 0;
+  right: 3rem;
+  font-family: var(--font-display);
+  font-size: clamp(280px, 40vw, 520px);
+  line-height: 0.85;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255,255,255,0.04);
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.02em;
+}
+
+.hero-eyebrow {
+  position: absolute;
+  top: 50%;
+  right: 3rem;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-eyebrow::before {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 60px;
+  background: var(--red);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 1.5rem;
+}
+.hero-tag::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--red);
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 10vw, 9rem);
+  line-height: 0.92;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+h1 em {
+  font-style: normal;
+  color: var(--red);
+}
+
+.hero-desc {
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  max-width: 420px;
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--red);
+  color: white;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 1rem 2.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+.btn-primary:hover { background: var(--red-dark); transform: translateY(-2px); }
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.btn-ghost:hover { color: var(--text); }
+.btn-ghost svg { width: 36px; height: 36px; }
+
+.hero-stats {
+  position: absolute;
+  bottom: 5rem;
+  right: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 2;
+}
+.hero-stat {
+  text-align: right;
+}
+.hero-stat-num {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+.hero-stat-num span { color: var(--red); }
+.hero-stat-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(6px); }
+}
+.hero-scroll::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(180deg, var(--red) 0%, transparent 100%);
+}
+
+/* ─── MARQUEE ─── */
+.marquee-wrap {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  overflow: hidden;
+  padding: 0.8rem 0;
+}
+.marquee-track {
+  display: flex;
+  gap: 0;
+  animation: marquee 28s linear infinite;
+  width: max-content;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0 2.5rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  border-right: 1px solid var(--border);
+}
+.marquee-item .dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--red);
+  flex-shrink: 0;
+}
+
+/* ─── SERVICES ─── */
+.services {
+  padding: 8rem 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 4rem;
+  gap: 2rem;
+}
+
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.section-link {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s;
+  flex-shrink: 0;
+  padding-bottom: 0.25rem;
+}
+.section-link:hover { color: var(--red); }
+.section-link::after { content: '→'; font-size: 1rem; }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+}
+
+.service-item {
+  background: var(--surface);
+  padding: 3rem;
+  position: relative;
+  cursor: default;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+.service-item::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.service-item:hover::before { transform: scaleX(1); }
+.service-item:hover { background: var(--surface2); }
+
+.service-num {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--text-dim);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.02em;
+  transition: color 0.3s;
+}
+.service-item:hover .service-num { color: rgba(200,16,46,0.25); }
+
+.service-icon-wrap {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--border-hot);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: background 0.3s;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px));
+}
+.service-item:hover .service-icon-wrap { background: var(--red-glow); }
+
+.service-icon-wrap svg {
+  width: 24px;
+  height: 24px;
+  stroke: var(--red);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-name {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.service-desc {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 340px;
+}
+
+.service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+.service-tag {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.8rem;
+}
+
+/* ─── WHY US ─── */
+.why-section {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 8rem 3rem;
+}
+.why-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 8rem;
+  align-items: center;
+}
+
+.why-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+}
+.why-stat {
+  background: var(--black);
+  padding: 2.5rem 2rem;
+}
+.why-stat-num {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--red);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+.why-stat-label {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.why-list {
+  list-style: none;
+}
+.why-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.6;
+  transition: color 0.2s;
+}
+.why-list li:hover { color: var(--text); }
+.why-list li::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 1px;
+  background: var(--red);
+  margin-top: 0.75rem;
+  flex-shrink: 0;
+}
+.why-list li:first-child { border-top: 1px solid var(--border); }
+
+/* ─── BOOKING ─── */
+.booking-section {
+  padding: 8rem 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 8rem;
+  align-items: start;
+}
+
+.booking-info {
+  position: sticky;
+  top: 6rem;
+}
+
+.booking-address {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.booking-address p {
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 2;
+}
+.booking-address a {
+  color: var(--red);
+  text-decoration: none;
+}
+.booking-address a:hover { text-decoration: underline; }
+
+.booking-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--text);
+  text-decoration: none;
+  margin-top: 1.5rem;
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+.booking-phone:hover { color: var(--red); }
+.booking-phone svg { width: 28px; height: 28px; stroke: var(--red); fill: none; stroke-width: 1.5; }
+
+.form-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 3rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.field {
+  margin-bottom: 1.5rem;
+}
+.field label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.6rem;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  background: var(--black);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 300;
+  padding: 0.9rem 1.1rem;
+  transition: border-color 0.2s;
+  -webkit-appearance: none;
+  appearance: none;
+  outline: none;
+  border-radius: 0;
+}
+.field select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+}
+.field select option { background: var(--surface2); }
+.field textarea { resize: vertical; min-height: 120px; }
+.field input:focus,
+.field select:focus,
+.field textarea:focus { border-color: var(--red); }
+
+.form-submit {
+  width: 100%;
+  background: var(--red);
+  color: white;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+.form-submit:hover { background: var(--red-dark); }
+
+.form-success-msg {
+  display: none;
+  background: rgba(200,16,46,0.1);
+  border: 1px solid var(--border-hot);
+  padding: 1rem 1.25rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+.form-success-msg.show { display: block; }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 4rem 3rem 2rem;
+}
+.footer-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 4rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--border);
+}
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+.footer-brand span { color: var(--red); }
+.footer-tagline {
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 240px;
+}
+.footer-col h4 {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 1.25rem;
+}
+.footer-col a, .footer-col p {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  text-decoration: none;
+  line-height: 2;
+  transition: color 0.2s;
+}
+.footer-col a:hover { color: var(--text); }
+.footer-bottom {
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+}
+.footer-bottom a { color: var(--text-dim); text-decoration: none; }
+.footer-bottom a:hover { color: var(--text-muted); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  nav { padding: 1.25rem 1.5rem; }
+  .nav-links { display: none; }
+  .hero { padding: 0 1.5rem 4rem; min-height: 100svh; }
+  .hero-number { font-size: 40vw; right: -2rem; }
+  .hero-stats { right: 1.5rem; bottom: 4rem; }
+  .hero-eyebrow { display: none; }
+  .services { padding: 5rem 1.5rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .section-header { flex-direction: column; align-items: flex-start; }
+  .why-section { padding: 5rem 1.5rem; }
+  .why-inner { grid-template-columns: 1fr; gap: 4rem; }
+  .booking-section { grid-template-columns: 1fr; gap: 4rem; padding: 5rem 1.5rem; }
+  .booking-info { position: static; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  footer { padding: 3rem 1.5rem 2rem; }
+  .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+}
+
+/* ─── ANIMATIONS ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">ELITE <span>AUDIO</span> & CUSTOMS</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#booking">Book Now</a></li>
+    <li><a href="tel:6893515698" class="nav-cta">Call (689) 351-5698</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-number">01</div>
+  <div class="hero-eyebrow">Orlando, Florida</div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Orlando's Premier Custom Shop</div>
+    <h1>ELITE<br><em>AUDIO</em><br>& CUSTOMS</h1>
+    <p class="hero-desc">Professional car audio, window tinting, truck suspension & lift kits, and custom wheels — engineered for performance, built to last.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary">
+        Book Your Appointment
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="tel:6893515698" class="btn-ghost">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="17.5" stroke="rgba(200,16,46,0.4)"/>
+          <path d="M13 12h2l1 4-1.5 1.5c1 2 3 4 5 5L21 21l4 1v2c0 1-1 2-2 2C12 26 10 14 13 12z" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-num">500<span>+</span></div>
+      <div class="hero-stat-label">Happy Customers</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">10<span>+</span></div>
+      <div class="hero-stat-label">Years Experience</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">7<span>/7</span></div>
+      <div class="hero-stat-label">Days Open</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="dot"></span>Car Audio Installation</div>
+    <div class="marquee-item"><span class="dot"></span>Window Tinting</div>
+    <div class="marquee-item"><span class="dot"></span>Truck Suspension & Lifts</div>
+    <div class="marquee-item"><span class="dot"></span>Custom Wheels & Tires</div>
+    <div class="marquee-item"><span class="dot"></span>ReadyLift · Rough Country</div>
+    <div class="marquee-item"><span class="dot"></span>Ceramic Tint Films</div>
+    <div class="marquee-item"><span class="dot"></span>Expert Alignment</div>
+    <div class="marquee-item"><span class="dot"></span>Premium Sound Tuning</div>
+    <div class="marquee-item"><span class="dot"></span>Car Audio Installation</div>
+    <div class="marquee-item"><span class="dot"></span>Window Tinting</div>
+    <div class="marquee-item"><span class="dot"></span>Truck Suspension & Lifts</div>
+    <div class="marquee-item"><span class="dot"></span>Custom Wheels & Tires</div>
+    <div class="marquee-item"><span class="dot"></span>ReadyLift · Rough Country</div>
+    <div class="marquee-item"><span class="dot"></span>Ceramic Tint Films</div>
+    <div class="marquee-item"><span class="dot"></span>Expert Alignment</div>
+    <div class="marquee-item"><span class="dot"></span>Premium Sound Tuning</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header reveal">
+    <div>
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">OUR<br>SERVICES</h2>
+    </div>
+    <a href="#booking" class="section-link">Book a Service</a>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-item reveal">
+      <div class="service-num">01</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      </div>
+      <div class="service-name">CAR AUDIO</div>
+      <p class="service-desc">High-end audio system installation — speakers, subwoofers, amplifiers, and custom sound tuning for a premium listening experience tailored to your vehicle.</p>
+      <div class="service-tags">
+        <span class="service-tag">Head Units</span>
+        <span class="service-tag">Subwoofers</span>
+        <span class="service-tag">Amplifiers</span>
+        <span class="service-tag">Sound Tuning</span>
+      </div>
+    </div>
+
+    <div class="service-item reveal reveal-delay-1">
+      <div class="service-num">02</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="1"/><path d="M3 10h18M8 21h8M12 16v5"/></svg>
+      </div>
+      <div class="service-name">WINDOW TINT</div>
+      <p class="service-desc">Professional installation of premium ceramic tint films. Superior UV protection, heat rejection, and privacy for all vehicle types — precision-cut for a flawless fit.</p>
+      <div class="service-tags">
+        <span class="service-tag">Ceramic Film</span>
+        <span class="service-tag">UV Protection</span>
+        <span class="service-tag">Heat Rejection</span>
+        <span class="service-tag">All Vehicles</span>
+      </div>
+    </div>
+
+    <div class="service-item reveal reveal-delay-2">
+      <div class="service-num">03</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+      </div>
+      <div class="service-name">SUSPENSION & LIFTS</div>
+      <p class="service-desc">Expert suspension upgrades and lift kit installation using ReadyLift, Rough Country, and other leading brands. Professional alignment included with every installation.</p>
+      <div class="service-tags">
+        <span class="service-tag">ReadyLift</span>
+        <span class="service-tag">Rough Country</span>
+        <span class="service-tag">Leveling Kits</span>
+        <span class="service-tag">Alignment</span>
+      </div>
+    </div>
+
+    <div class="service-item reveal reveal-delay-3">
+      <div class="service-num">04</div>
+      <div class="service-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M19.07 4.93l-2.83 2.83M7.76 16.24l-2.83 2.83"/></svg>
+      </div>
+      <div class="service-name">CUSTOM WHEELS</div>
+      <p class="service-desc">Custom wheel fitment and professional tire installation from a wide selection of premium brands. Expert alignment services ensure a perfect, safe ride.</p>
+      <div class="service-tags">
+        <span class="service-tag">Fitment</span>
+        <span class="service-tag">Tire Installation</span>
+        <span class="service-tag">Premium Brands</span>
+        <span class="service-tag">Alignment</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section" id="why">
+  <div class="why-inner">
+    <div class="why-stats reveal">
+      <div class="why-stat">
+        <div class="why-stat-num">500+</div>
+        <div class="why-stat-label">Satisfied Customers</div>
+      </div>
+      <div class="why-stat">
+        <div class="why-stat-num">10+</div>
+        <div class="why-stat-label">Years in Business</div>
+      </div>
+      <div class="why-stat">
+        <div class="why-stat-num">100%</div>
+        <div class="why-stat-label">Satisfaction Rate</div>
+      </div>
+      <div class="why-stat">
+        <div class="why-stat-num">7/7</div>
+        <div class="why-stat-label">Days Per Week</div>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <p class="section-label">Why Choose Us</p>
+      <h2 class="section-title" style="margin-bottom:2.5rem;">BUILT ON<br>PRECISION</h2>
+      <ul class="why-list">
+        <li>Certified technicians with 10+ years of hands-on experience</li>
+        <li>Premium quality parts and materials — no compromises</li>
+        <li>Custom installation precisely tailored to your vehicle</li>
+        <li>Full warranty on all workmanship, guaranteed</li>
+        <li>Competitive pricing across all services in the Orlando area</li>
+        <li>Fast turnaround — we respect your time</li>
+        <li>State-of-the-art tools and installation equipment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+  <div class="booking-info reveal">
+    <p class="section-label">Get Started</p>
+    <h2 class="section-title" style="margin-bottom:1.5rem;">BOOK YOUR<br>APPOINTMENT</h2>
+    <p style="font-size:0.9rem;font-weight:300;color:var(--text-muted);line-height:1.8;max-width:340px;">Fill out the form and we'll contact you within 24 hours to confirm your appointment and discuss your project.</p>
+    <a href="tel:6893515698" class="booking-phone">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.6 19.79 19.79 0 01.22 1a2 2 0 012-2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      (689) 351-5698
+    </a>
+    <div class="booking-address">
+      <p>
+        📍 9677 E Colonial Dr<br>Orlando, FL 32817<br><br>
+        Mon – Fri: 9AM – 6PM<br>
+        Saturday: 10AM – 5PM<br>
+        Sunday: 11AM – 4PM<br><br>
+        <a href="mailto:support@eliteaudiocustom.com">support@eliteaudiocustom.com</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="form-card reveal reveal-delay-1">
+    <div class="form-success-msg" id="formSuccess">
+      Appointment request received — we'll be in touch shortly to confirm.
+    </div>
+    <form onsubmit="handleBooking(event)">
+      <div class="form-row">
+        <div class="field">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel">
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="service">Service Type *</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service…</option>
+          <option value="car-audio">Car Audio Installation</option>
+          <option value="window-tinting">Window Tinting</option>
+          <option value="suspension">Truck Suspension & Lift Kits</option>
+          <option value="wheels">Custom Wheels & Tires</option>
+          <option value="other">Other Services</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="vehicle">Vehicle Details</label>
+        <input type="text" id="vehicle" name="vehicle" placeholder="Year, Make, Model">
+      </div>
+      <div class="field">
+        <label for="message">Tell Us About Your Project</label>
+        <textarea id="message" name="message" placeholder="Describe what you're looking for…"></textarea>
+      </div>
+      <button type="submit" class="form-submit">Request Appointment →</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">ELITE <span>AUDIO</span><br>& CUSTOMS</div>
+        <p class="footer-tagline">Orlando's premier destination for car audio, window tinting, suspension, and custom wheels.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Car Audio</a>
+        <a href="#services">Window Tinting</a>
+        <a href="#services">Suspension & Lifts</a>
+        <a href="#services">Custom Wheels</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:6893515698">(689) 351-5698</a>
+        <a href="mailto:support@eliteaudiocustom.com">Email Us</a>
+        <p>9677 E Colonial Dr<br>Orlando, FL 32817</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Mon–Fri: 9AM – 6PM</p>
+        <p>Saturday: 10AM – 5PM</p>
+        <p>Sunday: 11AM – 4PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Elite Audio & Customs Orlando. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function handleBooking(e) {
+  e.preventDefault();
+  const s = document.getElementById('formSuccess');
+  s.classList.add('show');
+  e.target.reset();
+  setTimeout(() => s.classList.remove('show'), 6000);
+}
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(en => {
+    if (en.isIntersecting) {
+      en.target.classList.add('visible');
+      io.unobserve(en.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Nav background on scroll
+const nav = document.querySelector('nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 80) {
+    nav.style.background = 'rgba(10,10,10,0.96)';
+    nav.style.borderBottom = '1px solid rgba(255,255,255,0.06)';
+    nav.style.backdropFilter = 'blur(12px)';
+  } else {
+    nav.style.background = 'linear-gradient(180deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0) 100%)';
+    nav.style.borderBottom = 'none';
+    nav.style.backdropFilter = 'blur(2px)';
+  }
+});
+</script>
+</body>
+</html>
